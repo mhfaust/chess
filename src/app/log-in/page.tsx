@@ -5,6 +5,12 @@ import { facebookLogIn, githubLogIn, googleLogIn } from '@/app/serverActions';
 import { useSession } from 'next-auth/react';
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
+import { Metadata } from 'next';
+
+export const getMetadata: Metadata = {
+	title: 'Log In',
+	description: 'Log in to your account',
+}
 
 const LogInPage = () => {
 	const session = useSession();

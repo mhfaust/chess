@@ -4,6 +4,7 @@
 	"private": true,
 	"scripts": {
 		"build": "next build",
+		"watch-css-types": "tcm -p 'src/**/*.css' -w",
 		"css-types": "./scripts/generate-css-types.sh",
 		"dev": "next dev",
 		"format": "dprint fmt",
